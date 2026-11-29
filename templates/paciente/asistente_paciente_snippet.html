@@ -1,0 +1,5 @@
+{% load static %}
+{% if request.user.is_authenticated and request.user.rol == "PACIENTE" or es_interfaz_paciente %}
+<link rel="stylesheet" href="{% static 'css/medinova_chatbot_2.css' %}">
+<script src="{% static 'js/medinova_chatbot_2.js' %}" defer></script>
+{% endif %}
